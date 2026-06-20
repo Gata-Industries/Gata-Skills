@@ -1,0 +1,8 @@
+interface:
+  display_name: "Gata Inference Self-Service"
+  short_description: "Inspect Gata Inference accounts, models, quota, tokens, and checkout links from the CLI."
+  default_prompt: "Use $gata-inference to inspect a Gata Inference account, list available models, query quota or billing, bootstrap tokens, or create checkout links through the existing APIs."
+
+policy:
+  allow_implicit_invocation: true
+
